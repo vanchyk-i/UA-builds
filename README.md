@@ -1,9 +1,9 @@
-# twiNX-UA — збірки
+# UA-builds
 
-Готові збірки twiNX-UA (українська версія twiNX, Twitch-клієнта для Nintendo Switch) для оновлення через RemoteSync.
+Готові збірки української версії Twitch-клієнта для Nintendo Switch. Звідси їх забирає RemoteSync для оновлення в один клік.
 
-Поточна версія: 0.9.1-ua.2
+Поточна версія: 0.9.1-ua.3
 
-Файл: `switch/TwiNX-UA/TwiNX-UA.nro` → на SD-карту в `sdmc:/switch/TwiNX-UA/`.
+Файл `switch/TwiNX-UA/TwiNX-UA.nro` кладеться на SD-карту в `sdmc:/switch/TwiNX-UA/`.
 
-На основі [twiNX](https://github.com/DomazinUS/twiNX). Ліцензія GPL-3.0.
+Оригінальна програма: https://github.com/DomazinUS/twiNX (ліцензія GPL-3.0).
