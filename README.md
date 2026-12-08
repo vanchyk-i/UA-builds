@@ -2,7 +2,7 @@
 
 Готові збірки української версії Twitch-клієнта для Nintendo Switch. Звідси їх забирає RemoteSync для оновлення в один клік.
 
-Поточна версія: 0.9.1-ua.7
+Поточна версія: 0.9.1-ua.8
 
 Файл `switch/TwiNX-UA/TwiNX-UA.nro` кладеться на SD-карту в `sdmc:/switch/TwiNX-UA/`.
 
