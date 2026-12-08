@@ -14,3 +14,10 @@
 
 Файл `switch/TWNS/TWNS.nro` кладеться на SD-карту в `sdmc:/switch/TWNS/`.
 Журнал роботи (для звіту про помилки): `sdmc:/switch/TWNS/twns.log`.
+
+## SyncBLF
+
+Програма, щоб надсилати з консолі логи і скріншоти у приватний репозиторій для перевірки. Поточна версія: 1.0.0
+
+Файл `switch/SyncBLF/SyncBLF.nro` кладеться на SD-карту в `sdmc:/switch/SyncBLF/`.
+Ключ GitHub кладеться у файл `sdmc:/config/SyncBLF/token.txt` (у цьому репозиторії його немає).
