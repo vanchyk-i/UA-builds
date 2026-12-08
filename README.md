@@ -7,3 +7,10 @@
 Файл `switch/TwiNX-UA/TwiNX-UA.nro` кладеться на SD-карту в `sdmc:/switch/TwiNX-UA/`.
 
 Оригінальна програма: https://github.com/DomazinUS/twiNX (ліцензія GPL-3.0).
+
+## TWNS (тестова версія)
+
+Нова програма в стилі Twitch на телевізорі. Поточна версія: 0.1.0
+
+Файл `switch/TWNS/TWNS.nro` кладеться на SD-карту в `sdmc:/switch/TWNS/`.
+Журнал роботи (для звіту про помилки): `sdmc:/switch/TWNS/twns.log`.
