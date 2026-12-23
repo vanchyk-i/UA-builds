@@ -1,9 +1,10 @@
-0.11.7
-The pointer follows the nose of a detached Joy-Con and no longer learns false movement while you hold it.
-Twisting the Joy-Con around its own length doesn't move the pointer, however you hold it.
-Options, Joy-Con motion: new "Trembling hand", "Smoothing" and "Running ahead" settings.
-"Record movement" is there too. The app shows step by step which Joy-Con to take, which to lay down and what to do.
-The dark theme has its 0.11.5 colors again.
-A press counts only inside a button's outline.
-The strip of button hints is see-through, and lists show under it. Windows open over it.
-Letters and signs on button icons are bolder and centered.
+0.11.8
+The video under the overlay chat is blurred, so the text is easier to read. Switch and strength: Chat, Chat over the video.
+You can drag the chat over the bottom panel. When you let go, it moves above the panel.
+The chat's width and font sliders no longer stop the picture.
+The last line of a new message is no longer cut off.
+When Twitch itself is late, the video shows by how many seconds, and the stream doesn't reconnect for nothing.
+The Joy-Con pointer follows slow movements and doesn't slide back after a stop.
+With a Joy-Con held nose up, the pointer no longer mixes up left-right with up-down.
+"Record movement" waits for you before each step.
+While you type with a detached Joy-Con, X adds a space.
