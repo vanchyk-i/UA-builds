@@ -1,8 +1,9 @@
-0.11.6
-New white theme: Options, Interface, Theme. Buttons, the title and the chat over the video stay dark in it.
-The dark theme now has black pages. The menu, chat and panels are slightly lighter.
-The A button is labeled "Select" everywhere.
-When you point with a detached Joy-Con, ZR or ZL is shown beside "Select".
-Lists in Options scroll only when the next item doesn't fit on the screen.
-Right from the menu goes to the card opposite, and left goes to the menu item at the same height.
-Button hints in the player no longer cover the last row of settings and rewards, and they use the full width at the bottom.
+0.11.7
+The pointer follows the nose of a detached Joy-Con and no longer learns false movement while you hold it.
+Twisting the Joy-Con around its own length doesn't move the pointer, however you hold it.
+Options, Joy-Con motion: new "Trembling hand", "Smoothing" and "Running ahead" settings.
+"Record movement" is there too. The app shows step by step which Joy-Con to take, which to lay down and what to do.
+The dark theme has its 0.11.5 colors again.
+A press counts only inside a button's outline.
+The strip of button hints is see-through, and lists show under it. Windows open over it.
+Letters and signs on button icons are bolder and centered.
