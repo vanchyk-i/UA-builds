@@ -1,12 +1,8 @@
-0.11.5
-The app is in Ukrainian or English. You choose the language on the first screen and can change it later in Options, Interface. After this update the app asks for the language once.
-"Check for updates" opens a window at once and shows the answer in it.
-Button hints on Home and the other tabs have their own place at the bottom and don't cover the cards.
-With the keyboard open, button hints are in the last line of the text field. They disappear when your text reaches them.
-Joy-Con signs in Controls and in the hints look like the ones on the console: triangles for the direction buttons, a thicker + and −.
-Restarting a stream while you rewind it keeps your place.
-In rewards the arrows also reach tiles beyond the edge of the screen, and in the player they reach the Back button.
-Recordings no longer show the "Y: write" hint.
-The subscription badge on a person's card is named in the app's language.
-The last chat row beside the keyboard should no longer be cut off.
-After you leave the player, the app frees the last downloaded pieces of the stream.
+0.11.6
+New white theme: Options, Interface, Theme. Buttons, the title and the chat over the video stay dark in it.
+The dark theme now has black pages. The menu, chat and panels are slightly lighter.
+The A button is labeled "Select" everywhere.
+When you point with a detached Joy-Con, ZR or ZL is shown beside "Select".
+Lists in Options scroll only when the next item doesn't fit on the screen.
+Right from the menu goes to the card opposite, and left goes to the menu item at the same height.
+Button hints in the player no longer cover the last row of settings and rewards, and they use the full width at the bottom.
