@@ -1,9 +1,13 @@
-0.11.9
-The Joy-Con pointer follows the way you hold your hand: turning your wrist moves it less, and trembling shows less.
-Adapt to my hand: the app learns your movements. Turn it off or forget what it learned in the Joy-Con motion settings.
-Chat lines no longer jump when older ones load above them.
-Changing the chat mode should drop fewer video frames, and leaving the player is faster.
-Chat text goes from 10 to 40 px. Chat height changes in 5% steps.
-The strongest blur under the chat is weaker. The app converted your value, so the look stays almost the same.
-New sliders in Interface: transparency of the hint strip and of the buttons in it.
-The white theme is gone.
+0.11.10
+When a streamer raids, the player follows to the other channel. A strip over the video shows the channel, the title and a countdown, and lets you stay.
+The Joy-Con pointer no longer drifts after circular movements.
+The pointer moves more evenly.
+Player statistics show how many updates a second the Joy-Con sends.
+Recording Joy-Con movement has a new step, Circles.
+The panel at the bottom of the player is lower and has the same height for live streams and recordings.
+The smallest delay is measured only once the picture moves.
+Chat over the video no longer jumps when you start dragging it.
+New defaults for chat over the video: background darkness 40%, blur strength 20%. Values you changed stay.
+Typing a space with X vibrates.
+Each change in the update window has its own dot and spacing.
+If a piece of video fails to reach the player, the app tries again before it stops the video.
