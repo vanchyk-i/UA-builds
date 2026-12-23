@@ -1,10 +1,9 @@
-0.11.8
-The video under the overlay chat is blurred, so the text is easier to read. Switch and strength: Chat, Chat over the video.
-You can drag the chat over the bottom panel. When you let go, it moves above the panel.
-The chat's width and font sliders no longer stop the picture.
-The last line of a new message is no longer cut off.
-When Twitch itself is late, the video shows by how many seconds, and the stream doesn't reconnect for nothing.
-The Joy-Con pointer follows slow movements and doesn't slide back after a stop.
-With a Joy-Con held nose up, the pointer no longer mixes up left-right with up-down.
-"Record movement" waits for you before each step.
-While you type with a detached Joy-Con, X adds a space.
+0.11.9
+The Joy-Con pointer follows the way you hold your hand: turning your wrist moves it less, and trembling shows less.
+Adapt to my hand: the app learns your movements. Turn it off or forget what it learned in the Joy-Con motion settings.
+Chat lines no longer jump when older ones load above them.
+Changing the chat mode should drop fewer video frames, and leaving the player is faster.
+Chat text goes from 10 to 40 px. Chat height changes in 5% steps.
+The strongest blur under the chat is weaker. The app converted your value, so the look stays almost the same.
+New sliders in Interface: transparency of the hint strip and of the buttons in it.
+The white theme is gone.
