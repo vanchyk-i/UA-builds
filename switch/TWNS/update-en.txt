@@ -1,18 +1,15 @@
-0.11.13
-NEW AND REMOVED FEATURES
-The chat shows messages deleted by a moderator, and bans and mutes: who got one and for how long.
-"Teach it my hand" in Options › Joy-Con motion: twist your wrist for about 10 seconds, and the cursor drifts less when you turn it. The cursor no longer learns in the background.
-At the first start the app shows how to hold a Joy-Con. Controls has the same page and new pictures.
-"Smoothing" of the cursor is now a slider: off, weak, normal.
-"Brightness of grey text" in the settings of the chat over the video makes replies and Twitch notices easier to read on a light picture.
-FIXES AND CHANGES
-A recording that is still being made should go on without a pause to load the next part.
-The picture should no longer jerk when you go back to 1× from a higher speed.
-At 4×, 60 fps video shows 30 pictures a second, spaced more evenly.
-"Playback statistics" counts the playback speed in the internet speed you need.
-If the console refuses to read a piece of a stream, the app reads it again.
-The default video quality in the dock is now Source. If it was the same as in handheld mode, it changes to Source once.
-Chat buttons under the pointer are brighter and have no white outline.
-Notifications in the top corner are as wide as their text.
-Leaving the player after a long time should be faster.
-Options now say where the limiter, compressor and equalizer are, and what to do when the cursor lags on a TV.
+0.11.14
+New features:
+"Text colour" in the options of the chat over the video: brightness and shadow of the main and the grey text. Each dimming keeps its own values.
+Before "Teach it my hand" you see both Joy-Con and choose which one to teach. You can also forget what the left or the right one learned.
+The tutorial has six new steps: keyboard, emotes, rewinding a stream, skipping in a recording, its bar and its speed.
+A removed message says what happened: "- Deleted", "- Timed out (10 min)" or "- Banned".
+Fixes and changes:
+The cross or B leaves "Teach it my hand" and the recording of movement.
+The whole screen no longer lights up while movement is recorded.
+The Joy-Con lesson starts counting when you press "Start".
+"Record movement" is now in Options itself, under "Send log".
+The texts about holding the Joy-Con are simpler.
+After the console sleeps, a recording opens where it stood. A paused one opens when you press play.
+The app should use less memory.
+In this window the names of the groups are now headings.
