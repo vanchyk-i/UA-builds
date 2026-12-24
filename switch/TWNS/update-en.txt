@@ -1,13 +1,9 @@
-0.11.10
-When a streamer raids, the player follows to the other channel. A strip over the video shows the channel, the title and a countdown, and lets you stay.
-The Joy-Con pointer no longer drifts after circular movements.
-The pointer moves more evenly.
-Player statistics show how many updates a second the Joy-Con sends.
-Recording Joy-Con movement has a new step, Circles.
-The panel at the bottom of the player is lower and has the same height for live streams and recordings.
-The smallest delay is measured only once the picture moves.
-Chat over the video no longer jumps when you start dragging it.
-New defaults for chat over the video: background darkness 40%, blur strength 20%. Values you changed stay.
-Typing a space with X vibrates.
-Each change in the update window has its own dot and spacing.
-If a piece of video fails to reach the player, the app tries again before it stops the video.
+0.11.11
+Recordings play at 0.25× to 4×: a new button at the top of the player sets the speed.
+The Joy-Con pointer no longer creeps up or down during long movements.
+Turning your wrist shifts the pointer less.
+The pointer stays still while you press ZR or A. You can turn this off in the Joy-Con motion settings.
+A new setting, Stop at the edge, is off by default: the pointer turns back from the edge of the screen at once.
+Trembling hand is now a plain slider without Auto, set to 0.5°/s.
+With the log on, the picture no longer stutters every 5 seconds.
+After you seek in a recording, the chat adds messages gradually so the screen doesn't stop.
