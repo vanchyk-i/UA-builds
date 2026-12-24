@@ -1,9 +1,11 @@
-0.11.11
-Recordings play at 0.25× to 4×: a new button at the top of the player sets the speed.
-The Joy-Con pointer no longer creeps up or down during long movements.
-Turning your wrist shifts the pointer less.
-The pointer stays still while you press ZR or A. You can turn this off in the Joy-Con motion settings.
-A new setting, Stop at the edge, is off by default: the pointer turns back from the edge of the screen at once.
-Trembling hand is now a plain slider without Auto, set to 0.5°/s.
-With the log on, the picture no longer stutters every 5 seconds.
-After you seek in a recording, the chat adds messages gradually so the screen doesn't stop.
+0.11.12
+Recordings at 1.25× to 4× play more smoothly, and the picture no longer stays behind the sound for long.
+The first stream after the app starts no longer gets stuck at a delay of over 4 seconds.
+The Joy-Con pointer doesn't run off when you put the controller on a table, and slow wrist twists move it less.
+A press doesn't stop the pointer while your hand is moving. The keyboard types as soon as you press.
+Chat messages and buttons light up under the pointer.
+B closes the message menu first. On Home it asks to leave even when the pointer is on a card.
+New setting "Hold to leave the player" in Options › Features, off at first.
+When you open a recording, the player reminds you that a swipe rewinds or skips.
+Muted sound comes back for the next video.
+Button hints are more see-through, unless you changed them yourself.
