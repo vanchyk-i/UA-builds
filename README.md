@@ -10,14 +10,14 @@
 
 ## TWNS (тестова версія)
 
-Поточна версія: 0.11.12
+Поточна версія: 0.11.13
 
 Файл `switch/TWNS/TWNS.nro` кладеться на SD-карту в `sdmc:/switch/TWNS/`.
 Журнал роботи (для звіту про помилки): `sdmc:/switch/TWNS/twns.log`.
 
 ### TWNS in English (test version)
 
-Current version: 0.11.12
+Current version: 0.11.13
 
 A Twitch client for Nintendo Switch in Ukrainian and English. Copy `switch/TWNS/TWNS.nro` to `sdmc:/switch/TWNS/` on the SD card.
 
