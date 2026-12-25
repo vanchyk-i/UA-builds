@@ -1,9 +1,9 @@
-0.11.16
+0.11.17
 New features:
-An "Outline transparency" slider for the text of the chat over the video. It replaces "Outline brightness": the outline is now always black.
+A "Joy-Con movement in the log" switch (Options › Features › More). The app logs how the Joy-Con and the cursor moved. It is off by default; turn it on when the cursor misbehaves.
 Fixes and changes:
-"Outline thickness" is now in pixels of the console's screen: 0 to 3 in steps of 0.25. The outline is solid and even, and the thickness you chose before is kept.
-Backgrounds of neighbouring rows and messages in the chat merge into one, without light stripes between them.
-"Edge blur" of the background now spreads equally inwards and outwards.
-Stream pictures update together with the page instead of only after a restart.
-When a channel removes all its 7TV emotes, the old ones no longer show.
+"Outline thickness" of the chat's text is now exact: each unit adds one pixel. Before, "2" gave three pixels and the edge looked like a shadow.
+The outline is the same on the console and on the TV: 1 is one pixel of the screen.
+The outline of thin letters is no longer pale.
+A stream picture that was still loading when you updated the page no longer stays old.
+The channel's 7TV emotes no longer disappear when 7TV sends an answer without the channel's data.
