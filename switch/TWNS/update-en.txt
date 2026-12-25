@@ -1,19 +1,9 @@
-0.11.15
+0.11.16
 New features:
-Outline and background for the letters of the chat over the video: thickness and brightness of the outline; opacity, margin and blur of the background. Separate for the grey and the main text. They replace the shadow.
-A rewards button on the keyboard, next to the one that changes its side. The rewards open over the keys.
-SR and R on the right Joy-Con, SR and L on the left one also centre the pointer. SL works on both.
-The pointer's "Running ahead" setting is gone.
+An "Outline transparency" slider for the text of the chat over the video. It replaces "Outline brightness": the outline is now always black.
 Fixes and changes:
-A stream opened from Home has the same delay as after the reload button. The spinner stays a little longer before the first picture.
-The first reward after the app starts no longer fails.
-The newest chat messages no longer go under the field and the buttons when you open a stream again.
-Streams with 120 pictures a second play at an even 60. The list of qualities marks them with an asterisk and a note.
-Statistics count dropped frames correctly on these streams.
-The pointer no longer creeps while your hand is still.
-The pointer hides when you stop moving, even if your hand trembles a little.
-New pointer smoothing: less trembling and less lag.
-"Teach it my hand" goes step by step like "Record movement": you start each step. The left Joy-Con is drawn from the correct side.
-Button hints are now the fifth step of the tutorial.
-Default brightness of the chat text: main 95 %, grey 50 %.
-The picture of the controller in Controls no longer has the logo.
+"Outline thickness" is now in pixels of the console's screen: 0 to 3 in steps of 0.25. The outline is solid and even, and the thickness you chose before is kept.
+Backgrounds of neighbouring rows and messages in the chat merge into one, without light stripes between them.
+"Edge blur" of the background now spreads equally inwards and outwards.
+Stream pictures update together with the page instead of only after a restart.
+When a channel removes all its 7TV emotes, the old ones no longer show.
