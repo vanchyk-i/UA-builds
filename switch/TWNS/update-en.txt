@@ -1,15 +1,18 @@
-0.11.18
+0.11.19
 New features:
-Separate sound settings for headphones: wired, Bluetooth, and USB. They turn on by themselves when headphones are connected. The default is 100% volume without processing.
-Pink noise works while the stream is paused.
-Your Twitch sign-in is stored encrypted on the memory card. The file works only on your console.
-When you sign out or reset the settings, the app cancels its access key at Twitch.
+All texts show buttons and sticks as pictures. While the left Joy-Con is in use, you see its buttons everywhere.
+In windows with a choice, + confirms and B cancels. On the left Joy-Con these are − and the down button. Where you have to hold the confirm button, hold + too. + also sends logs.
+The strip at the bottom tells what the stick does: scroll, or press it to go back to new messages.
+A star beside an emote set on the keyboard: the chosen set comes first.
+A text size button on the chat beside the keyboard.
+Sound processing is also in Options › Video and sound. Pink noise works there without a stream.
+Text style of the chat: switches for grey and main text.
 Fixes and changes:
-The first stream after the start opens without the chat. The chat with its emotes loads once the picture is there, and rewards 3 seconds later. This should keep the screen from freezing at the start.
-New defaults: the chat over the video on the left, text colors for each dimming level, stronger vibration, holding B to leave the player, a 150 MB cache. Your saved values stay.
-If low latency does not start the first time, the app tries again with the next stream.
-The equalizer has no 1.4 kHz band for headphones and the dock.
-SR on the right Joy-Con and SL on the left one no longer center the cursor. SL and R on the right one do, and SR and L on the left one.
-Controls: L and R are labeled in the picture. How to hold: the text says which finger presses what.
-Account comes right before About in Options.
-At startup the app deletes files on the card that it no longer uses.
+The first stream after the start: new connections open one at a time, and the chat connects once the picture moves. The video should not have to wait.
+Emoji and emotes load one at a time while a video plays. Opening the emoji should not stop the stream.
+A reward you cannot take now has a grey button with the reason above it.
+The video beside the chat stays in the middle while the settings are open.
+A factory reset does not sign you out of Twitch.
+Cache: 200 MB by default, the slider goes from 100 to 300 MB. Old avatars and covers go first, then emotes. The new size shows right after clearing.
+Place on the screen is last in the chat settings. The descriptions are shorter.
+Joy-Con movement in the log shows only while the log is on.
