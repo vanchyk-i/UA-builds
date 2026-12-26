@@ -1,9 +1,15 @@
-0.11.17
+0.11.18
 New features:
-A "Joy-Con movement in the log" switch (Options › Features › More). The app logs how the Joy-Con and the cursor moved. It is off by default; turn it on when the cursor misbehaves.
+Separate sound settings for headphones: wired, Bluetooth, and USB. They turn on by themselves when headphones are connected. The default is 100% volume without processing.
+Pink noise works while the stream is paused.
+Your Twitch sign-in is stored encrypted on the memory card. The file works only on your console.
+When you sign out or reset the settings, the app cancels its access key at Twitch.
 Fixes and changes:
-"Outline thickness" of the chat's text is now exact: each unit adds one pixel. Before, "2" gave three pixels and the edge looked like a shadow.
-The outline is the same on the console and on the TV: 1 is one pixel of the screen.
-The outline of thin letters is no longer pale.
-A stream picture that was still loading when you updated the page no longer stays old.
-The channel's 7TV emotes no longer disappear when 7TV sends an answer without the channel's data.
+The first stream after the start opens without the chat. The chat with its emotes loads once the picture is there, and rewards 3 seconds later. This should keep the screen from freezing at the start.
+New defaults: the chat over the video on the left, text colors for each dimming level, stronger vibration, holding B to leave the player, a 150 MB cache. Your saved values stay.
+If low latency does not start the first time, the app tries again with the next stream.
+The equalizer has no 1.4 kHz band for headphones and the dock.
+SR on the right Joy-Con and SL on the left one no longer center the cursor. SL and R on the right one do, and SR and L on the left one.
+Controls: L and R are labeled in the picture. How to hold: the text says which finger presses what.
+Account comes right before About in Options.
+At startup the app deletes files on the card that it no longer uses.
